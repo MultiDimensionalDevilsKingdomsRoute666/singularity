@@ -19,7 +19,7 @@
     "javascript-obfuscator": "^4.1.1",
     "min-signal": "^1.0.2",
     "normalize-wheel": "^1.0.1",
-    "patch-package": "^8.0.0",
+    "patch-package": "^8.0.1",
     "simplex-noise": "^4.0.3",
     "stats.js": "^0.17.0",
     "three": "^0.180.0",
